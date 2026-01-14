@@ -35,6 +35,7 @@ Este projeto utiliza **Inteligência Artificial e Visão Computacional** para:
 ---
 
 ## 🗂️ Estrutura do Projeto
+```bash
 postura-home-office/
 │
 ├── main.py # Arquivo principal
@@ -42,7 +43,7 @@ postura-home-office/
 ├── angle_utils.py # Cálculo de ângulos e referências verticais
 ├── alerts.py # Avaliação da postura
 ├── requirements.txt # Dependências do projeto
-
+```
 
 ---
 
